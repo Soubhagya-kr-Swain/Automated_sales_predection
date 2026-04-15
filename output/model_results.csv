@@ -1,0 +1,7 @@
+Model,CV_MAE,Test_MAE,Test_RMSE,Test_R2
+Lasso Regression,5.313,5.102,6.623,0.7434
+Random Forest,5.62,5.205,6.772,0.7317
+XGBoost,5.13,5.243,6.591,0.7459
+Ridge Regression,5.321,5.27,6.813,0.7285
+Gradient Boosting,5.134,5.272,6.713,0.7364
+Linear Regression,5.323,5.276,6.821,0.7279
